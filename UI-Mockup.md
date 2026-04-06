@@ -1,2 +1,2 @@
 ## UI Mockup
-<img alt="project_p2_modified" src="https://github.com/user-attachments/assets/6f903700-0303-4820-95a6-fc6d4f9d0134" />
+<img alt="Spiral Figma Project_p4 (1)" src="https://github.com/user-attachments/assets/5decce4f-7733-447e-8055-13fbda9072b2" />

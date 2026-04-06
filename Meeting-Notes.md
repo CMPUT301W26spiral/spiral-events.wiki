@@ -1,1 +1,1 @@
-[CMPUT 301 Meeting Notes.pdf](https://github.com/user-attachments/files/26102525/CMPUT.301.Meeting.Notes.pdf)
+[CMPUT 301 Meeting Notes - Google Docs.pdf](https://github.com/user-attachments/files/26493633/CMPUT.301.Meeting.Notes.-.Google.Docs.pdf)
